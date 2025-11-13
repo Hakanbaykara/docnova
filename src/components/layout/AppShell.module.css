@@ -1,0 +1,27 @@
+.layout {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 16px;
+}
+
+.logo {
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.contentWrapper {
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.innerContent {
+  width: 100%;
+  max-width: 1200px;
+}
